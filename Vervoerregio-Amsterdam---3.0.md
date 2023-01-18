@@ -12,5 +12,7 @@ Toen ik het ontwerp had gemaakt ben ik gaan beginnen met het bouwen van de websi
 <img src="https://user-images.githubusercontent.com/112860052/204798741-d175ef43-27d5-416e-ac20-a8d8bede4b88.png" width="60%">
 
 ## Integreren
+Ik heb doormiddel van Github desktop mijn website naar Github gepusht en het staat via Github Pages online.
 
 ## Testen
+Ik heb mijn website getest met Lighthouse en er kwam een 100 score uit. Ik heb ook getest doormiddel van alleen het toetsenbord te gebruiken en getest op een screenreader.
