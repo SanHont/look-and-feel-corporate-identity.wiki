@@ -1,7 +1,7 @@
 ## Analyseren
 Nadat ik de feedback had ontvangen na de afspraak bij hun op kantoor ben ik weer gaan kijken hoe ik dat het beste zou kunnen toe passen zodat het nog meer naar hun wens zal zijn. Tijdens de afspraak zelf had ik de feedback in een document genoteerd en heb ik ook mee geluisterd naar wat de andere voor feedback kregen zodat ik die waar nodig was ook nog zou kunnen toepassen.
 
-User story's
+User story was dat ze een website wouden hebben waarop je kon zien hoe je een website toegankelijk kan maken voor iedere gebruiker. 
 
 ## Ontwerpen
 Nadat ik feedback had gekregen van de vervoerregio Amsterdam en we met onze groep een styleguide hadden ontworpen ben ik opnieuw gaan ontwerpen hoe ik wou dat mijn website er uit zou gaan zien.  Ik heb deze keer niet op papier mijn ontwerp gemaakt maar ik wou kijken of ik het misschien ook in het programma Figma zou kunnen maken. Dus in plaats van op papier heb ik het digitaal gemaakt. Mijn ontwerp in figma zag er als volgt uit:
