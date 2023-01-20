@@ -13,6 +13,12 @@ Toen ik het ontwerp had gemaakt ben ik gaan beginnen met het bouwen van de websi
 
 <img src="https://user-images.githubusercontent.com/112860052/204798741-d175ef43-27d5-416e-ac20-a8d8bede4b88.png" width="60%">
 
+<img src="https://user-images.githubusercontent.com/112860052/213697051-11df77ef-ded4-425b-b394-3d5b6330c584.png" width="60%">
+Hier is een code voorbeeld waarbij ik verschillende classes maak om een formulier te bouwen. En ook een class waarbij ik toggle tussen zichtbaar en niet zichtbaar. 
+
+<img src="https://user-images.githubusercontent.com/112860052/213697378-66e1ab1a-33f9-4fd1-a2a4-64ef5fc4e3de.png" width="60%">
+Hier is een voorbeeld van de javascript waarbij ik tussen de verschillende classes toggle.
+
 ## Integreren
 Ik heb doormiddel van Github desktop mijn website naar Github gepusht en het staat via Github Pages online.
 
